@@ -1,8 +1,8 @@
 # Juarez Gabriel
 
-**`Python · SQL · JavaScript · Node.js`**
+**Python · JavaScript · TypeScript · SQL**
 
-Desarrolladora enfocada en automatización de seguridad, análisis de datos y herramientas backend.
+Desarrollador enfocado en automatización de seguridad, análisis de datos y herramientas backend.
 Actualmente en búsqueda de nuevas oportunidades — no dudes en escribirme.
 
 ---
@@ -29,8 +29,8 @@ Construyo herramientas que resuelven problemas reales: automatización de audito
 ## Tecnologías
 
 ```
-Lenguajes     Python · SQL · JavaScript · Node.js
-Cloud         AWS · Azure (IAM, seguridad)
-Datos         Jupyter · Pandas · pipelines de datos
-Herramientas  Git · automatización · REST APIs
+Lenguajes    Python · JavaScript · TypeScript · SQL
+Cloud        AWS · Azure (IAM, seguridad)
+Datos        Jupyter · Pandas · pipelines de datos
+Herramientas Git · automatización · REST APIs
 ```
