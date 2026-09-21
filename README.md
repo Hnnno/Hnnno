@@ -1,4 +1,4 @@
-# Juarez Ambar
+# Juarez Gabriel
 
 **`Python · SQL · JavaScript · Node.js`**
 
