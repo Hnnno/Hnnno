@@ -66,19 +66,19 @@ Hoy trabajo sobre tres ejes:
 
 **Lenguajes**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-1C1B18?style=for-the-badge&logo=python&logoColor=C8B89A) ![TypeScript](https://img.shields.io/badge/TypeScript-1C1B18?style=for-the-badge&logo=typescript&logoColor=C8B89A) ![JavaScript](https://img.shields.io/badge/JavaScript-1C1B18?style=for-the-badge&logo=javascript&logoColor=D6C7AA) ![SQL](https://img.shields.io/badge/SQL-1C1B18?style=for-the-badge&logo=postgresql&logoColor=C8B89A)
 
 **Cloud y seguridad**
 
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge) ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge)
+![AWS](https://img.shields.io/badge/AWS-C96A3B?style=for-the-badge) ![Azure](https://img.shields.io/badge/Azure-C96A3B?style=for-the-badge)
 
 **Datos e IA**
 
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white) ![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Pandas](https://img.shields.io/badge/Pandas-C8B89A?style=for-the-badge&logo=pandas&logoColor=1C1B18) ![Jupyter](https://img.shields.io/badge/Jupyter-C8B89A?style=for-the-badge&logo=jupyter&logoColor=1C1B18) ![Transformers](https://img.shields.io/badge/Transformers-C8B89A?style=for-the-badge&logo=huggingface&logoColor=1C1B18)
 
 **Backend y herramientas**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-1F6FEB?style=for-the-badge)
+![Node.js](https://img.shields.io/badge/Node.js-1C1B18?style=for-the-badge&logo=nodedotjs&logoColor=C8B89A) ![Git](https://img.shields.io/badge/Git-C96A3B?style=for-the-badge&logo=git&logoColor=F3E6D4) ![REST APIs](https://img.shields.io/badge/REST%20APIs-1C1B18?style=for-the-badge)
 
 ---
 
