@@ -133,7 +133,7 @@
       </g>
 
       <!-- Minimal terminal -->
-      <g transform="translate(268 252)">
+      <g transform="translate(268 228)">
         <rect width="196" height="78" rx="10" fill="url(#termBg)" stroke="#334155" stroke-width="1.2"/>
         <rect width="196" height="20" rx="10" fill="#162033"/>
         <rect y="10" width="196" height="10" fill="#162033"/>
