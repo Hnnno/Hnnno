@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="Gabriel Juarez (@Hnnno) — Automatización de seguridad, datos e IA aplicada · Backend" width="100%" />
+  <img src="./assets/banner.svg" alt="Gabriel Juarez (@Hnnno) — Seguridad Cloud · Ingeniería de Datos · IA Aplicada" width="100%" />
 </p>
 
 # Gabriel Juarez

@@ -1,39 +1,201 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="bannerTitle bannerDesc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="bannerTitle bannerDesc">
   <title id="bannerTitle">Gabriel Juarez (@Hnnno)</title>
-  <desc id="bannerDesc">Automatización de seguridad, datos e IA aplicada · Backend</desc>
+  <desc id="bannerDesc">Seguridad Cloud, Ingeniería de Datos e IA Aplicada. Argentina, UTC-3.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0f1724"/>
-      <stop offset="55%" stop-color="#132033"/>
-      <stop offset="100%" stop-color="#0c1a24"/>
+      <stop offset="0%" stop-color="#070b14"/>
+      <stop offset="48%" stop-color="#0b1220"/>
+      <stop offset="100%" stop-color="#0f172a"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#3dbeb0"/>
-      <stop offset="100%" stop-color="#6ea8d8"/>
+    <radialGradient id="glowCyan" cx="86%" cy="22%" r="42%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="18%" cy="88%" r="38%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.22"/>
+      <stop offset="60%" stop-color="#10b981" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIndigo" cx="68%" cy="72%" r="36%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.26"/>
+      <stop offset="58%" stop-color="#6366f1" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="border" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.55"/>
+      <stop offset="45%" stop-color="#334155" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.5"/>
     </linearGradient>
-    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#3dbeb0" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#3dbeb0" stop-opacity="0"/>
+    <linearGradient id="nameShine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
     </linearGradient>
+    <linearGradient id="accentBar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="shieldFill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#123044"/>
+      <stop offset="100%" stop-color="#0b1a2c"/>
+    </linearGradient>
+    <linearGradient id="shieldStroke" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="lineGlow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.15"/>
+      <stop offset="50%" stop-color="#67e8f9" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="termBg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#0b1220"/>
+    </linearGradient>
+    <pattern id="dots" width="16" height="16" patternUnits="userSpaceOnUse">
+      <circle cx="1.1" cy="1.1" r="0.9" fill="#94a3b8" opacity="0.16"/>
+    </pattern>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#64748b" stroke-width="0.6" opacity="0.13"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect width="1200" height="360" rx="22"/>
+    </clipPath>
+    <filter id="softGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="3.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
   </defs>
 
-  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
-  <rect x="0" y="0" width="1200" height="280" rx="18" fill="url(#glow)"/>
-  <rect x="1.5" y="1.5" width="1197" height="277" rx="16.5" fill="none" stroke="#2a3b4f" stroke-width="3"/>
+  <g clip-path="url(#cardClip)">
+    <rect width="1200" height="360" fill="url(#bg)"/>
+    <rect width="1200" height="360" fill="url(#dots)"/>
+    <rect width="1200" height="360" fill="url(#grid)"/>
+    <rect width="1200" height="360" fill="url(#glowCyan)"/>
+    <rect width="1200" height="360" fill="url(#glowEmerald)"/>
+    <rect width="1200" height="360" fill="url(#glowIndigo)"/>
+    <rect x="0" y="0" width="8" height="360" fill="url(#accentBar)" opacity="0.9"/>
 
-  <g opacity="0.18" stroke="#8fb4c9" stroke-width="1">
-    <path d="M860 36h280M860 72h280M860 108h280M860 144h280M860 180h280M860 216h280"/>
-    <path d="M896 20v240M948 20v240M1000 20v240M1052 20v240M1104 20v240"/>
+    <!-- Right-side cloud security topology -->
+    <g transform="translate(708 28)">
+      <path d="M86 168 C128 118, 176 96, 236 108" fill="none" stroke="url(#lineGlow)" stroke-width="1.6"/>
+      <path d="M236 108 C292 118, 328 154, 348 198" fill="none" stroke="#38bdf8" stroke-width="1.4" opacity="0.7"/>
+      <path d="M86 168 C112 210, 142 240, 194 254" fill="none" stroke="#10b981" stroke-width="1.4" opacity="0.65"/>
+      <path d="M194 254 C250 270, 312 246, 348 198" fill="none" stroke="#818cf8" stroke-width="1.4" opacity="0.7"/>
+      <path d="M236 108 C248 156, 236 198, 194 254" fill="none" stroke="#67e8f9" stroke-width="1.2" opacity="0.45"/>
+      <path d="M86 168 C150 176, 196 188, 236 198" fill="none" stroke="#38bdf8" stroke-width="1.1" opacity="0.35" stroke-dasharray="4 6"/>
+
+      <!-- Cloud node -->
+      <g transform="translate(206 72)">
+        <path d="M16 40c-8 0-14-6-14-13 0-6 4-11 10-13 2-8 9-13 17-13 7 0 13 4 16 10 2-1 4-1 6-1 8 0 14 6 14 14 0 1 0 2-.2 3 5 2 8 6 8 11 0 7-6 12-13 12H16z" fill="#0f2740" stroke="#38bdf8" stroke-width="1.5"/>
+        <circle cx="36" cy="30" r="3.2" fill="#38bdf8">
+          <animate attributeName="opacity" values="0.55;1;0.55" dur="2.8s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+
+      <!-- IAM node -->
+      <g transform="translate(52 142)">
+        <circle cx="34" cy="26" r="24" fill="#0f1f33" stroke="#10b981" stroke-width="1.5"/>
+        <circle cx="34" cy="20" r="6" fill="none" stroke="#6ee7b7" stroke-width="1.5"/>
+        <path d="M22 36c3-7 21-7 24 0" fill="none" stroke="#6ee7b7" stroke-width="1.5" stroke-linecap="round"/>
+        <circle cx="34" cy="26" r="28" fill="none" stroke="#10b981" stroke-width="1" opacity="0.35">
+          <animate attributeName="r" values="26;31;26" dur="3.2s" repeatCount="indefinite"/>
+          <animate attributeName="opacity" values="0.4;0.08;0.4" dur="3.2s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+
+      <!-- Data node -->
+      <g transform="translate(322 172)">
+        <circle cx="26" cy="26" r="24" fill="#14162e" stroke="#818cf8" stroke-width="1.5"/>
+        <rect x="16" y="16" width="20" height="5" rx="1.5" fill="#a5b4fc"/>
+        <rect x="16" y="24" width="20" height="5" rx="1.5" fill="#818cf8" opacity="0.85"/>
+        <rect x="16" y="32" width="14" height="5" rx="1.5" fill="#6366f1" opacity="0.9"/>
+      </g>
+
+      <!-- Automation node -->
+      <g transform="translate(168 228)">
+        <circle cx="26" cy="26" r="23" fill="#10241f" stroke="#34d399" stroke-width="1.5"/>
+        <path d="M18 26h16M26 18v16" stroke="#6ee7b7" stroke-width="1.6" stroke-linecap="round"/>
+        <circle cx="26" cy="26" r="4" fill="#10b981">
+          <animate attributeName="opacity" values="0.5;1;0.5" dur="2.2s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+
+      <!-- Shield -->
+      <g transform="translate(196 118)" filter="url(#softGlow)">
+        <path d="M40 8 L78 22 V58 C78 86 62 108 40 120 C18 108 2 86 2 58 V22 Z" fill="url(#shieldFill)" stroke="url(#shieldStroke)" stroke-width="2"/>
+        <path d="M40 20 L66 30 V56 C66 76 55 92 40 102 C25 92 14 76 14 56 V30 Z" fill="#0b1a2c" stroke="#38bdf8" stroke-width="1" opacity="0.9"/>
+        <path d="M28 58 L37 68 L54 46" fill="none" stroke="#34d399" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Minimal terminal -->
+      <g transform="translate(268 252)">
+        <rect width="196" height="78" rx="10" fill="url(#termBg)" stroke="#334155" stroke-width="1.2"/>
+        <rect width="196" height="20" rx="10" fill="#162033"/>
+        <rect y="10" width="196" height="10" fill="#162033"/>
+        <circle cx="14" cy="10" r="3.2" fill="#f87171"/>
+        <circle cx="26" cy="10" r="3.2" fill="#fbbf24"/>
+        <circle cx="38" cy="10" r="3.2" fill="#34d399"/>
+        <text x="52" y="14" fill="#94a3b8" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="10">soc · pipeline</text>
+        <text x="12" y="38" fill="#67e8f9" font-family="Consolas, Menlo, Monaco, monospace" font-size="11">$ iam.review --cloud</text>
+        <rect x="12" y="46" width="78" height="5" rx="2.5" fill="#1e3a4c"/>
+        <rect x="12" y="46" width="54" height="5" rx="2.5" fill="#38bdf8"/>
+        <rect x="12" y="56" width="78" height="5" rx="2.5" fill="#1e3a4c"/>
+        <rect x="12" y="56" width="36" height="5" rx="2.5" fill="#10b981"/>
+        <rect x="12" y="66" width="78" height="5" rx="2.5" fill="#1e3a4c"/>
+        <rect x="12" y="66" width="62" height="5" rx="2.5" fill="#818cf8"/>
+        <text x="100" y="52" fill="#94a3b8" font-family="Consolas, Menlo, Monaco, monospace" font-size="10">aws</text>
+        <text x="100" y="62" fill="#94a3b8" font-family="Consolas, Menlo, Monaco, monospace" font-size="10">azure</text>
+        <text x="100" y="72" fill="#94a3b8" font-family="Consolas, Menlo, Monaco, monospace" font-size="10">sql</text>
+      </g>
+    </g>
+
+    <!-- Left typography -->
+    <rect x="56" y="42" width="78" height="4" rx="2" fill="url(#accentBar)"/>
+
+    <text x="56" y="112" fill="url(#nameShine)" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="54" font-weight="700" letter-spacing="-0.8">Gabriel Juarez</text>
+
+    <g transform="translate(56 132)">
+      <rect width="92" height="30" rx="15" fill="#0f2740" stroke="#38bdf8" stroke-width="1.2"/>
+      <text x="46" y="20" text-anchor="middle" fill="#7dd3fc" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="14" font-weight="700">@Hnnno</text>
+
+      <rect x="104" width="196" height="30" rx="15" fill="#10241f" stroke="#10b981" stroke-width="1.2"/>
+      <circle cx="122" cy="15" r="4.5" fill="#34d399">
+        <animate attributeName="opacity" values="0.45;1;0.45" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="122" cy="15" r="8" fill="none" stroke="#34d399" stroke-width="1" opacity="0.45">
+        <animate attributeName="r" values="7;11;7" dur="1.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0.5;0.05;0.5" dur="1.8s" repeatCount="indefinite"/>
+      </circle>
+      <text x="136" y="20" fill="#d1fae5" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13.5" font-weight="600">Argentina · UTC-3</text>
+    </g>
+
+    <text x="56" y="204" fill="#cbd5e1" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="20" font-weight="500">Seguridad Cloud · Ingeniería de Datos · IA Aplicada</text>
+
+    <g transform="translate(56 232)">
+      <rect width="86" height="32" rx="8" fill="#111827" stroke="#334155"/>
+      <circle cx="16" cy="16" r="4" fill="#38bdf8"/>
+      <text x="28" y="21" fill="#e2e8f0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600">Python</text>
+
+      <rect x="96" width="118" height="32" rx="8" fill="#111827" stroke="#334155"/>
+      <circle cx="112" cy="16" r="4" fill="#10b981"/>
+      <text x="124" y="21" fill="#e2e8f0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600">AWS / Azure</text>
+
+      <rect x="224" width="68" height="32" rx="8" fill="#111827" stroke="#334155"/>
+      <circle cx="240" cy="16" r="4" fill="#818cf8"/>
+      <text x="252" y="21" fill="#e2e8f0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600">SQL</text>
+
+      <rect x="302" width="112" height="32" rx="8" fill="#111827" stroke="#334155"/>
+      <circle cx="318" cy="16" r="4" fill="#38bdf8"/>
+      <text x="330" y="21" fill="#e2e8f0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13" font-weight="600">TypeScript</text>
+    </g>
+
+    <text x="56" y="312" fill="#64748b" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="13">Automatización · Datos · Backend</text>
   </g>
-  <circle cx="1048" cy="92" r="46" fill="none" stroke="#3dbeb0" stroke-width="1.5" opacity="0.55"/>
-  <circle cx="1048" cy="92" r="22" fill="#3dbeb0" opacity="0.16"/>
-  <circle cx="1118" cy="168" r="8" fill="#6ea8d8" opacity="0.7"/>
-  <circle cx="980" cy="188" r="5" fill="#3dbeb0" opacity="0.65"/>
-  <path d="M1048 92 L1118 168 L980 188 Z" fill="none" stroke="#6ea8d8" stroke-width="1.2" opacity="0.35"/>
 
-  <rect x="64" y="58" width="72" height="4" rx="2" fill="url(#accent)"/>
-
-  <text x="64" y="128" fill="#f4f7fb" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-0.5">Gabriel Juarez</text>
-  <text x="64" y="168" fill="#8fd9d0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="600">@Hnnno</text>
-  <text x="64" y="214" fill="#c5d2de" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="20">Automatización de seguridad · Datos e IA aplicada · Backend</text>
+  <rect x="1.5" y="1.5" width="1197" height="357" rx="20.5" fill="none" stroke="url(#border)" stroke-width="3"/>
 </svg>
