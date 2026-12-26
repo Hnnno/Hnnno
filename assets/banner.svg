@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="bannerTitle bannerDesc">
+  <title id="bannerTitle">Gabriel Juarez (@Hnnno)</title>
+  <desc id="bannerDesc">Automatización de seguridad, datos e IA aplicada · Backend</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f1724"/>
+      <stop offset="55%" stop-color="#132033"/>
+      <stop offset="100%" stop-color="#0c1a24"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3dbeb0"/>
+      <stop offset="100%" stop-color="#6ea8d8"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3dbeb0" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#3dbeb0" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="280" rx="18" fill="url(#bg)"/>
+  <rect x="0" y="0" width="1200" height="280" rx="18" fill="url(#glow)"/>
+  <rect x="1.5" y="1.5" width="1197" height="277" rx="16.5" fill="none" stroke="#2a3b4f" stroke-width="3"/>
+
+  <g opacity="0.18" stroke="#8fb4c9" stroke-width="1">
+    <path d="M860 36h280M860 72h280M860 108h280M860 144h280M860 180h280M860 216h280"/>
+    <path d="M896 20v240M948 20v240M1000 20v240M1052 20v240M1104 20v240"/>
+  </g>
+  <circle cx="1048" cy="92" r="46" fill="none" stroke="#3dbeb0" stroke-width="1.5" opacity="0.55"/>
+  <circle cx="1048" cy="92" r="22" fill="#3dbeb0" opacity="0.16"/>
+  <circle cx="1118" cy="168" r="8" fill="#6ea8d8" opacity="0.7"/>
+  <circle cx="980" cy="188" r="5" fill="#3dbeb0" opacity="0.65"/>
+  <path d="M1048 92 L1118 168 L980 188 Z" fill="none" stroke="#6ea8d8" stroke-width="1.2" opacity="0.35"/>
+
+  <rect x="64" y="58" width="72" height="4" rx="2" fill="url(#accent)"/>
+
+  <text x="64" y="128" fill="#f4f7fb" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="52" font-weight="700" letter-spacing="-0.5">Gabriel Juarez</text>
+  <text x="64" y="168" fill="#8fd9d0" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="600">@Hnnno</text>
+  <text x="64" y="214" fill="#c5d2de" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="20">Automatización de seguridad · Datos e IA aplicada · Backend</text>
+</svg>
