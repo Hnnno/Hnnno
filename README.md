@@ -6,7 +6,7 @@
 
 **Automatización de seguridad · Datos · IA aplicada · Backend**
 
-Desarrollador en Argentina enfocado en herramientas que resuelven problemas concretos: auditorías de acceso en la nube, respuesta a incidentes, pipelines de datos e IA aplicada sobre backend.
+Desarrollador en Argentina enfocado en herramientas que resuelven problemas concretos: auditorías de acceso en la nube, respuesta a incidentes, pipelines de datos e IA aplicada sobre backend. Uso herramientas de inteligencia artificial y tengo un buen manejo de ellas.
 
 📍 Argentina · UTC-3  
 Disponible para nuevas oportunidades y colaboraciones.
@@ -22,6 +22,8 @@ Hoy trabajo sobre tres ejes:
 - **Seguridad y automatización cloud:** revisión de IAM, playbooks de incidentes y threat intelligence.
 - **Datos, SQL e IA aplicada:** limpieza y análisis de datos, optimización de consultas y pipelines de modelos.
 - **Herramientas backend:** utilidades en Node.js y TypeScript para organizar información y flujos de trabajo.
+
+También uso herramientas de IA con buen manejo: asistentes para programación, automatización y análisis de datos, y prompt engineering.
 
 ---
 
@@ -75,6 +77,10 @@ Hoy trabajo sobre tres ejes:
 **Datos e IA**
 
 ![Pandas](https://img.shields.io/badge/Pandas-C8B89A?style=for-the-badge&logo=pandas&logoColor=1C1B18) ![Jupyter](https://img.shields.io/badge/Jupyter-C8B89A?style=for-the-badge&logo=jupyter&logoColor=1C1B18) ![Transformers](https://img.shields.io/badge/Transformers-C8B89A?style=for-the-badge&logo=huggingface&logoColor=1C1B18)
+
+**Herramientas de IA**
+
+![Asistentes de IA](https://img.shields.io/badge/Asistentes%20de%20IA-C96A3B?style=for-the-badge) ![Prompt engineering](https://img.shields.io/badge/Prompt%20engineering-1C1B18?style=for-the-badge) ![IA para datos](https://img.shields.io/badge/IA%20para%20datos-C8B89A?style=for-the-badge)
 
 **Backend y herramientas**
 
