@@ -4,12 +4,12 @@
 
 # Gabriel Juarez
 
-**Automatización de seguridad · Datos · IA aplicada · Backend**
+**Seguridad cloud · Datos · IA aplicada · Backend**
 
-Desarrollador en Argentina enfocado en herramientas que resuelven problemas concretos: auditorías de acceso en la nube, respuesta a incidentes, pipelines de datos e IA aplicada sobre backend. Uso herramientas de inteligencia artificial y tengo un buen manejo de ellas.
+Soy desarrollador y construyo herramientas concretas: auditorías de acceso en la nube, respuesta a incidentes, pipelines de datos y backend. Uso a diario herramientas de IA para programar, automatizar y analizar datos, y las manejo bien.
 
 📍 Argentina · UTC-3  
-Disponible para nuevas oportunidades y colaboraciones.
+Disponible para oportunidades y colaboraciones.
 
 ---
 
@@ -17,13 +17,11 @@ Disponible para nuevas oportunidades y colaboraciones.
 
 Construyo software práctico: scripts y servicios que automatizan trabajo repetitivo, dejan evidencia clara y se pueden ejecutar de punta a punta. Me interesa el código limpio, las soluciones medibles y los proyectos que un equipo puede usar sin fricción.
 
-Hoy trabajo sobre tres ejes:
+Hoy trabajo en tres ejes:
 
-- **Seguridad y automatización cloud:** revisión de IAM, playbooks de incidentes y threat intelligence.
-- **Datos, SQL e IA aplicada:** limpieza y análisis de datos, optimización de consultas y pipelines de modelos.
-- **Herramientas backend:** utilidades en Node.js y TypeScript para organizar información y flujos de trabajo.
-
-También uso herramientas de IA con buen manejo: asistentes para programación, automatización y análisis de datos, y prompt engineering.
+- **Seguridad y automatización cloud:** revisión de IAM, respuesta a incidentes y threat intelligence.
+- **Datos, SQL e IA aplicada:** limpieza y análisis de datos, consultas SQL y pipelines de modelos.
+- **Herramientas backend:** utilidades en Node.js y TypeScript.
 
 ---
 
